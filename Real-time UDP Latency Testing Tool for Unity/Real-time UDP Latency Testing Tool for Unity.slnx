@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="../URP/Assembly-CSharp.csproj" Id="9a804367-aed6-4247-22d0-e98551483e44" />
+  <Project Path="Real-time UDP Latency Testing Tool for Unity/Real-time UDP Latency Testing Tool for Unity.pyproj" Type="888888a0-9f3d-457c-b088-3a5042f75d52" Id="395fcd7c-a85d-4fa1-84a8-c2780286b225">
+    <Build Project="false" />
+  </Project>
+</Solution>
